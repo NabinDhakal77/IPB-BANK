@@ -2,10 +2,8 @@
 import { StatusBar, StyleSheet, View } from "react-native";
 import { useFonts } from "expo-font";
 import { SafeAreaProvider } from "react-native-safe-area-context";
-import { GestureHandlerRootView } from "react-native-gesture-handler";
 
 import { PagerProvider, usePagerNavigation } from "./contexts/PagerContext";
-import { NavigationProvider } from "./contexts/NavigationContext";
 
 // Import SCREENS
 import { AccountProvider } from "./contexts/AccountContext";
@@ -25,10 +23,6 @@ import NotificationSettings from "./screens/NotificationSettings";
 import AppPreferences from "./screens/AppPreferences";
 import CardSettings from "./screens/CardSettings";
 import FindBranchMap from "./screens/FindBranchMap";
-import Deposit from "./screens/Deposit";
-import MBWAY from "./screens/MBWAY";
-import DEBIT from "./screens/DEBIT";
-import APPLEPAY from "./screens/APPLEPAY";
 import ForgotPassword from "./screens/ForgotPassword";
 import VerificationCode from "./screens/VerificationCode";
 import NewPassword from "./screens/NewPassword";
@@ -56,10 +50,6 @@ const SCREENS = [
   { name: "CardSettings", component: CardSettings },
   { name: "AppPreferences", component: AppPreferences },
   { name: "FindBranchMap", component: FindBranchMap },
-  { name: "Deposit", component: Deposit },
-  { name: "MBWAY", component: MBWAY },
-  { name: "Debit", component: DEBIT },
-  { name: "APPLEPAY", component: APPLEPAY },
   { name: "ForgotPassword", component: ForgotPassword },
   { name: "VerificationCode", component: VerificationCode },
   { name: "NewPassword", component: NewPassword },
@@ -68,7 +58,7 @@ const SCREENS = [
 function AppContent() {
   const { history, screenMap } = usePagerNavigation();
   return (
-    <NavigationProvider>
+    <>
       <StatusBar barStyle="light-content" backgroundColor="#5145aa" />
       <AccountProvider key={history[0]}>
         {history.map((name, i) => {
@@ -83,7 +73,7 @@ function AppContent() {
           );
         })}
       </AccountProvider>
-    </NavigationProvider>
+    </>
   );
 }
 
@@ -92,13 +82,9 @@ function AppContent() {
  */
 const App = () => {
   const [fontsLoaded, error] = useFonts({
-    "Arimo-Regular": require("./assets/fonts/Arimo-Regular.ttf"),
-    "Arimo-Bold": require("./assets/fonts/Arimo-Bold.ttf"),
-    "InknutAntiqua-ExtraBold": require("./assets/fonts/InknutAntiqua-ExtraBold.ttf"),
     "Inter-Regular": require("./assets/fonts/Inter-Regular.ttf"),
     "Inter-SemiBold": require("./assets/fonts/Inter-SemiBold.ttf"),
     "Inter-Bold": require("./assets/fonts/Inter-Bold.ttf"),
-    "Arima-Bold": require("./assets/fonts/Arima-Bold.ttf"),
   });
 
   if (!fontsLoaded && !error) {
@@ -106,13 +92,11 @@ const App = () => {
   }
 
   return (
-    <GestureHandlerRootView style={styles.container}>
-      <SafeAreaProvider>
-        <PagerProvider screens={SCREENS}>
-          <AppContent />
-        </PagerProvider>
-      </SafeAreaProvider>
-    </GestureHandlerRootView>
+    <SafeAreaProvider>
+      <PagerProvider screens={SCREENS}>
+        <AppContent />
+      </PagerProvider>
+    </SafeAreaProvider>
   );
 };
 

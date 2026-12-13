@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import { View, Text } from "react-native";
 import Feather from "@expo/vector-icons/Feather";
 import { usePagerNavigation } from "../contexts/PagerContext";

@@ -1,4 +1,3 @@
-import React from "react";
 import {
   Image,
   Pressable,
@@ -65,7 +64,7 @@ export function Avatar({ size = 46 }) {
   return (
     <Image
       style={{ height: size, width: size, borderRadius: size / 2, backgroundColor: "#f8e4ef" }}
-      source={photo ? { uri: photo } : require("../assets/Container.png")}
+      source={photo ? { uri: photo } : require("../assets/default-avatar.png")}
     />
   );
 }

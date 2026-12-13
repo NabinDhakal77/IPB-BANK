@@ -1,4 +1,3 @@
-import React from "react";
 import { View, Text } from "react-native";
 import { usePagerNavigation } from "../contexts/PagerContext";
 import { useAccount } from "../contexts/AccountContext";

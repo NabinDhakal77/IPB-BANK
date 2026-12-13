@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import { View, Text } from "react-native";
 import { Page, ui, Avatar, CTA } from "../components/BankUI";
 import { Group, Highlight } from "../components/SettingsUI";

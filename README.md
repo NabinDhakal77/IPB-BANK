@@ -13,13 +13,13 @@ A campus banking prototype for students and staff. Explore a sample account, mak
 Use Node.js 24.3 or later in the 24.x line, npm and an Expo Go client compatible with SDK 58. From the repository root, run
 
 ```sh
-npm ci
-npm start
+npm install
+npx expo start
 ```
 
-Connect your phone and computer to the same Wi-Fi network and scan the QR code in the terminal. The start script requests LAN port `8058`. If Expo Go keeps reloading, stop Metro, run `npm start -- --clear` and scan the new code. Check that the address belongs to your Wi-Fi adapter.
+Connect your phone and computer to the same Wi-Fi network and scan the QR code in the terminal. Press `w` to open the web preview.
 
-For a browser preview, run `npx expo start --web`. The web branch locator uses an illustrated map in place of the native map.
+The web branch locator uses an illustrated map in place of the native map.
 
 ## Try the demo
 

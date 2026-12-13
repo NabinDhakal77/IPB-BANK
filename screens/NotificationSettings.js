@@ -1,4 +1,3 @@
-import React from "react";
 import { Page } from "../components/BankUI";
 import { Group, Row, Highlight } from "../components/SettingsUI";
 import { useAccount } from "../contexts/AccountContext";

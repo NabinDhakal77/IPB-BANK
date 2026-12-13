@@ -1,4 +1,3 @@
-import React from "react";
 import { View, Image, Text, StyleSheet, useWindowDimensions } from "react-native";
 import { Brand, PrivacyButton, Tap, ui, bold, regular } from "./BankUI";
 import Landscape from "./Landscape";
@@ -39,7 +38,7 @@ export default function AccountCard({ details }) {
           style={[ui.row, { minHeight: 44, marginTop: compact ? 0 : 10 }]}
         >
           <Image
-            source={require("../assets/chip.png")}
+            source={require("../assets/card-chip.png")}
             style={{ width: 30, height: 23 }}
             resizeMode="contain"
           />

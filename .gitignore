@@ -10,9 +10,6 @@ turtle-build/
 *.tsbuildinfo
 expo-env.d.ts
 
-# Local starter project, independent of IPB Bank
-/my-expo-app/
-
 # Credentials and machine-specific settings
 .env
 .env.*

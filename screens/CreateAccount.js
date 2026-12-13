@@ -1,4 +1,3 @@
-import React from "react";
 import { usePagerNavigation } from "../contexts/PagerContext";
 import { AuthPage, PasswordForm } from "../components/AuthUI";
 

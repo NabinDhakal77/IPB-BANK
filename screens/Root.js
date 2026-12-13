@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import { View, Text } from "react-native";
 import { usePagerNavigation } from "../contexts/PagerContext";
 import { AuthPage, Field, Link, Primary } from "../components/AuthUI";

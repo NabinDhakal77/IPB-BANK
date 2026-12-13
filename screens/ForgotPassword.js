@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import { usePagerNavigation } from "../contexts/PagerContext";
 import { AuthPage, Field, Primary, Link, validEmail } from "../components/AuthUI";
 

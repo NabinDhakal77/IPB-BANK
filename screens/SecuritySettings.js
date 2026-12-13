@@ -1,5 +1,5 @@
-import React, { useState } from "react";
-import { Text, View } from "react-native";
+import { useState } from "react";
+import { Text } from "react-native";
 import { Page, ui, CTA } from "../components/BankUI";
 import { Group, Row, Highlight } from "../components/SettingsUI";
 import { PasswordForm, Field, Notice, Link } from "../components/AuthUI";

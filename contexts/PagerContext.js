@@ -8,7 +8,6 @@ export function PagerProvider({ screens, children }) {
   const [history, setHistory] = React.useState(["Welcome"]);
   const screenMap = React.useMemo(() =>
     Object.fromEntries(screens.map(({name}, index) => [name, index])), [screens]);
-  const currentPage = screenMap[history[history.length - 1]];
   const goToScreen = React.useCallback(name => {
     if (!Object.hasOwn(screenMap, name)) return;
     Keyboard.dismiss();
@@ -32,8 +31,7 @@ export function PagerProvider({ screens, children }) {
     });
     return () => listener.remove();
   }, [history, goToPrevious]);
-  const goToNext = () => goToScreen(screens[currentPage + 1]?.name);
-  return <PagerContext.Provider value={{history, currentPage, screenMap, goToScreen, goToPrevious, goToNext}}>
+  return <PagerContext.Provider value={{history, screenMap, goToScreen, goToPrevious}}>
     {children}
   </PagerContext.Provider>;
 }

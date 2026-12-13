@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import { Text, View } from "react-native";
 import Feather from "@expo/vector-icons/Feather";
 import { Page, Tap, ui, plum } from "../components/BankUI";

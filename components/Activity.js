@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import { View, Text, TextInput, StyleSheet, useWindowDimensions } from "react-native";
 import Feather from "@expo/vector-icons/Feather";
 import { useAccount } from "../contexts/AccountContext";
