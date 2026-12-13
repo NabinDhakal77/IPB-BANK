@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "IPB Bank",
+    "slug": "IPBMobileBankingInterface",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/ipb-logo.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/ipb-logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#8B117A"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "Show the optional front camera preview during demo account setup."
+      },
+      "bundleIdentifier": "com.yourcompany.ipbmobilebankinginterface"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FFFFFF"
+      },
+      "package": "com.yourcompany.ipbmobilebankinginterface"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "platforms": ["ios", "android", "web"]
+  }
+}

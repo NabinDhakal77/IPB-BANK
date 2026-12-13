@@ -1,0 +1,40 @@
+# Dependencies and generated output
+node_modules/
+.expo/
+.expo-shared/
+dist/
+web-build/
+coverage/
+turtle-build/
+*.log
+*.tsbuildinfo
+expo-env.d.ts
+
+# Local starter project, independent of IPB Bank
+/my-expo-app/
+
+# Credentials and machine-specific settings
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+*.p8
+*.p12
+*.key
+*.pem
+*.mobileprovision
+credentials.json
+google-services.json
+GoogleService-Info.plist
+local.properties
+*.apk
+*.aab
+*.ipa
+
+# Editors and operating systems
+.vscode/
+.idea/
+*.sw?
+.DS_Store
+Thumbs.db
